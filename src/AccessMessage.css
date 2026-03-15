@@ -1,0 +1,9 @@
+.adult {
+  font-size: 24px;
+  color: green;
+}
+
+.notAdult {
+  font-size: 24px;
+  color: red;
+}
